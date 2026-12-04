@@ -4,6 +4,16 @@ NVIDIA laptop GPU power unlock for RTX 40 & 50 series, with experimental support
 
 **Downloads and documentation: [www.nvpwrcontrol.site](https://www.nvpwrcontrol.site)**
 
+## Open source
+
+NvpwrControl is now open source. The source code is in this repository:
+
+- `NvpwrControl_Blackwell_Universal_v2_4_2_beta_adaptive_ui`: v2.4.2 for RTX 50 series (Blackwell)
+- `NvpwrControl_Asus_Scar16_4090_v2_4_3`: v2.4.3 for RTX 40 series
+- `MsiAfterburnerSync`: reapplies your MSI Afterburner overclock profile when MSI Center switches power modes
+
+Ready-to-run builds are not included here. Download them from [www.nvpwrcontrol.site](https://www.nvpwrcontrol.site).
+
 ## About this repository
 
 This repository is a fork of [LevinAi-arch/Nvpwrcontrol](https://github.com/LevinAi-arch/Nvpwrcontrol), but NvpwrControl here is a separate app. It is not the same software as "NvpwrControl Pro" by LevinAI, and the two projects are not affiliated.
