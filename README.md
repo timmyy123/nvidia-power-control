@@ -6,7 +6,7 @@ NVIDIA laptop GPU power unlock for RTX 40 & 50 series, with experimental support
 
 ## Open source
 
-NvpwrControl is now open source. The source code is in this repository:
+NvpwrControl is now open source under the [MIT License](LICENSE). The source code is in this repository:
 
 - `NvpwrControl_Blackwell_Universal_v2_4_2_beta_adaptive_ui`: v2.4.2 for RTX 50 series (Blackwell)
 - `NvpwrControl_Asus_Scar16_4090_v2_4_3`: v2.4.3 for RTX 40 series
