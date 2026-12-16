@@ -10,6 +10,10 @@ NvpwrControl is sold only at [www.nvpwrcontrol.site](https://www.nvpwrcontrol.si
 
 If you're not used to checking web addresses: anyone can get an address ending in `workers.dev`, `vercel.app`, `pages.dev`, `netlify.app` or `github.io` for free in a few minutes, without proving who they are. They're mostly used for hobby projects, uni assignments and new graduates' portfolios, not for serious commercial sales, unless it's a scam. That's also why scammers use them so often. Be very careful before paying on one of these addresses. An established business normally sells from a domain it owns.
 
+![Google AI Overview answering "how likely it's scam if a workers.dev domain website asks for money": very high, treat it as a scam until you independently prove otherwise](docs/google-workers-dev-scam-risk.png)
+
+*Google's AI Overview for "how likely it's scam if a workers.dev domain website asks for money". It cites security researchers at Fortra and Netskope, who reported sharp rises in phishing on `workers.dev` and `pages.dev`.*
+
 ## Open source
 
 NvpwrControl is now open source under the [MIT License](LICENSE). The source code is in this repository:
