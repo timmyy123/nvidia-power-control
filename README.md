@@ -4,6 +4,12 @@ NVIDIA laptop GPU power unlock for RTX 40 & 50 series, with experimental support
 
 **Downloads and documentation: [www.nvpwrcontrol.site](https://www.nvpwrcontrol.site)**
 
+## Buying safely
+
+NvpwrControl is sold only at [www.nvpwrcontrol.site](https://www.nvpwrcontrol.site).
+
+If you're not used to checking web addresses: anyone can get an address ending in `workers.dev`, `vercel.app`, `pages.dev`, `netlify.app` or `github.io` for free in a few minutes, without proving who they are. That's why scammers use them so often. Be very careful before paying on one of these addresses. An established business normally sells from a domain it owns.
+
 ## Open source
 
 NvpwrControl is now open source under the [MIT License](LICENSE). The source code is in this repository:
@@ -18,9 +24,20 @@ Ready-to-run builds are not included here. Download them from [www.nvpwrcontrol.
 
 This repository is a fork of [LevinAi-arch/Nvpwrcontrol](https://github.com/LevinAi-arch/Nvpwrcontrol), but NvpwrControl here is a separate app. It is not the same software as "NvpwrControl Pro" by LevinAI, and the two projects are not affiliated.
 
-How this project started, as GitHub recorded it:
+![Commit list of the main branch of LevinAi-arch/Nvpwrcontrol](docs/upstream-main-commits.webp)
 
-- **14 Sep 2026:** LevinAI created the original repository, then named `rtx-5070ti-laptop-160w-power-limit`. It held two commits: a research README about one RTX 5070 Ti laptop, with no app code.
-- **17 Sep 2026:** I forked it and added the NvpwrControl app, RTX 40 and 50 series support, and the NvpwrControl name.
-- **19 Sep 2026:** LevinAI merged that work into his repository as [pull request #15](https://github.com/LevinAi-arch/Nvpwrcontrol/pull/15): 115 files changed, 15,636 lines added. Before this, his repository contained no app code.
-- **4 Dec 2026:** his repository's history was rewritten to a single commit, so those contributions no longer appear in its commit list. They remain in this fork's history.
+*The `main` branch of LevinAi-arch/Nvpwrcontrol, which is no longer the repository's default branch.*
+
+How the project developed, as GitHub recorded it:
+
+- **14–15 Sep 2026:** LevinAI created the repository with a research README, and published the first NvpwrControl builds (up to v1.8.0) as zip files on its Releases page. His commits to the repository itself contain README files only.
+- **18 Sep 2026:** I committed the v1.8.0 source code to the repository, together with my RTX 40 series support and a redesigned UI, in five commits.
+- **19 Sep 2026:** LevinAI merged those commits as [pull request #15](https://github.com/LevinAi-arch/Nvpwrcontrol/pull/15). With 5 of the repository's 8 commits, GitHub listed me as its top contributor.
+- **3 Dec 2026:** LevinAI's NvpwrControl Pro C98 was the first of his public releases to list RTX 40 series support, about 2½ months after I added it. His earlier releases, v1.0 to v2.3.0, were for RTX 50 series laptops only.
+- **4 Dec 2026:** LevinAI created a new branch with no shared history and made it the default, so GitHub's contributor list now shows only him. The full history, including my commits, is still on the repository's `main` branch.
+
+### v1.8.0 and the current app
+
+v1.8.0 relies on a test-signed kernel driver. Its own README says it needs Secure Boot turned off in UEFI and Windows test signing turned on. Many games with kernel-level anti-cheat, such as Valorant, refuse to run in that mode.
+
+The current NvpwrControl (v2.4.x, the source in this repository) is a separate C# codebase I started on 29 Sep 2026. It works with Secure Boot on and doesn't install a kernel driver.
