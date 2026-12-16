@@ -37,7 +37,7 @@ How the project developed, as GitHub recorded it:
 - **14–15 Sep 2026:** LevinAI created the repository with a research README, and published the first NvpwrControl builds (up to v1.8.0) as zip files on its Releases page. His commits to the repository itself contain README files only.
 - **18 Sep 2026:** I committed the v1.8.0 source code to the repository, together with my RTX 40 series support and a redesigned UI, in five commits.
 - **19 Sep 2026:** LevinAI merged those commits as [pull request #15](https://github.com/LevinAi-arch/Nvpwrcontrol/pull/15). With 5 of the repository's 8 commits, GitHub listed me as its top contributor.
-- **3 Dec 2026:** LevinAI's NvpwrControl Pro C98 was the first of his public releases to list RTX 40 series support, about 2½ months after I added it. His earlier releases, v1.0 to v2.3.0, were for RTX 50 series laptops only.
+- **3 Dec 2026:** LevinAI's NvpwrControl Pro C98 was the first of his public releases to list RTX 40 series support, about 2½ months after I added it and sending him back the code. His earlier releases, v1.0 to v2.3.0, were for RTX 50 series laptops only.
 - **4 Dec 2026:** LevinAI created a new branch with no shared history and made it the default, so GitHub's contributor list now shows only him. The full history, including my commits, is still on the repository's `main` branch.
 
 ### v1.8.0 and the current app
