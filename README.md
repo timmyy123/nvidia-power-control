@@ -40,4 +40,8 @@ How the project developed, as GitHub recorded it:
 
 v1.8.0 relies on a test-signed kernel driver. Its own README says it needs Secure Boot turned off in UEFI and Windows test signing turned on. Many games with kernel-level anti-cheat, such as Valorant, refuse to run in that mode.
 
-The current NvpwrControl (v2.4.x, the source in this repository) is a separate C# codebase I started on 29 Sep 2026. It works with Secure Boot on and doesn't install a kernel driver.
+My RTX 40 series support isn't limited to v1.8.0. On 29 Sep 2026 I also added it to v2.4.2, the 2.x version that works with Secure Boot on, so games with kernel-level anti-cheat can still run. The current NvpwrControl (v2.4.x, the source in this repository) continues from there and doesn't install a kernel driver.
+
+![Discord, 29 Sep 2026: I send v2.4.2 with RTX 40 series support added, and LevinAI asks "Did you add RTX 4000 support to version 2.4.2?"](docs/discord-2026-09-29-rtx40-v2.jpg)
+
+*Discord, 29 Sep 2026. The download link has been removed.*
