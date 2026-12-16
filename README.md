@@ -8,7 +8,7 @@ NVIDIA laptop GPU power unlock for RTX 40 & 50 series, with experimental support
 
 NvpwrControl is sold only at [www.nvpwrcontrol.site](https://www.nvpwrcontrol.site).
 
-If you're not used to checking web addresses: anyone can get an address ending in `workers.dev`, `vercel.app`, `pages.dev`, `netlify.app` or `github.io` for free in a few minutes, without proving who they are. That's why scammers use them so often. Be very careful before paying on one of these addresses. An established business normally sells from a domain it owns.
+If you're not used to checking web addresses: anyone can get an address ending in `workers.dev`, `vercel.app`, `pages.dev`, `netlify.app` or `github.io` for free in a few minutes, without proving who they are. They're mostly used for hobby projects, uni assignments and new graduates' portfolios, not for serious commercial sales, unless it's a scam. That's also why scammers use them so often. Be very careful before paying on one of these addresses. An established business normally sells from a domain it owns.
 
 ## Open source
 
