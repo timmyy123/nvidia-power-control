@@ -14,9 +14,9 @@ If you're not used to checking web addresses: anyone can get an address ending i
 
 *Google's AI Overview for "how likely it's scam if a workers.dev domain website asks for money". It cites security researchers at Fortra and Netskope, who reported sharp rises in phishing on `workers.dev` and `pages.dev`.*
 
-## Open source
+## Source code
 
-NvpwrControl is now open source under the [MIT License](LICENSE). The source code is in this repository:
+The source code is in this repository:
 
 - `NvpwrControl_Blackwell_Universal_v2_4_2_beta_adaptive_ui`: v2.4.2 for RTX 50 series (Blackwell)
 - `NvpwrControl_Asus_Scar16_4090_v2_4_3`: v2.4.3 for RTX 40 series
