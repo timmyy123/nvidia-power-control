@@ -52,7 +52,7 @@ My RTX 40 series support isn't limited to v1.8.0. On 29 Sep 2026 I also added it
 
 ## December 2026: I won the DMCA, then Mark offered 50/50
 
-I won the DMCA Mark filed with Vercel against www.nvpwrcontrol.site. On 17 Dec 2026, Vercel closed the case: "no action is required from you". The site stayed up.
+I asked Mark for his consent before I started selling, and he agreed. He then filed a DMCA notice with Vercel against www.nvpwrcontrol.site, saying he never authorized me to sell. I easily proved that was false and won the DMCA. On 17 Dec 2026, Vercel closed the case: "no action is required from you". The site stayed up.
 
 ![Vercel Safety Team email, 17 Dec 2026: "We've closed this DMCA case, and no action is required from you."](docs/vercel-2026-12-17-dmca-closed.png)
 
