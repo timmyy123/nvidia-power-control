@@ -58,7 +58,7 @@ I asked Mark for his consent before I started selling, and he agreed. He then fi
 
 *My email address has been removed.*
 
-After I won the DMCA, I voluntarily asked him to discuss, although I didn't have to because he had already lost. On 18 Dec 2026, after discussion, Mark offered to keep selling together with a 50/50 profit split. I agreed and told him I would point the site to his once he gave the go. He never gave the go. Later that day he regretted it and said "neither party has accepted any proposals" and "All discussions were hypothetical".
+After I won the DMCA, I voluntarily asked him to discuss, although I didn't have to because he had already lost. On 18 Dec 2026, after discussion, Mark offered to keep selling together with a 50/50 profit split. I agreed and told him I would point the site to his once he gave the go. He never gave the go. Later that day he regretted it and said "neither party has accepted any proposals" and "All discussions were hypothetical". He even called his own proposal, the one I agreed to, hypothetical: "I confirm that my proposal was hypothetical".
 
 ![Discord, 18 Dec 2026: Mark's 50/50 offer, my reply, and his later messages calling it hypothetical](docs/discord-2026-12-18-levinai-offer.jpg)
 
