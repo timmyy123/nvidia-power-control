@@ -49,3 +49,17 @@ My RTX 40 series support isn't limited to v1.8.0. On 29 Sep 2026 I also added it
 ![Discord, 29 Sep 2026: I send v2.4.2 with RTX 40 series support added, and LevinAI asks "Did you add RTX 4000 support to version 2.4.2?"](docs/discord-2026-09-29-rtx40-v2.jpg)
 
 *Discord, 29 Sep 2026. The download link has been removed.*
+
+## December 2026: I won the DMCA, then Mark offered 50/50
+
+I won the DMCA Mark filed with Vercel against www.nvpwrcontrol.site. On 17 Dec 2026, Vercel closed the case: "no action is required from you". The site stayed up.
+
+![Vercel Safety Team email, 17 Dec 2026: "We've closed this DMCA case, and no action is required from you."](docs/vercel-2026-12-17-dmca-closed.png)
+
+*My email address has been removed.*
+
+After I won the DMCA, I voluntarily asked him to discuss, although I didn't have to because he had already lost. On 18 Dec 2026, after discussion, Mark offered to keep selling together with a 50/50 profit split. I agreed and told him I would point the site to his once he gave the go. He never gave the go. Later that day he regretted it and said "neither party has accepted any proposals" and "All discussions were hypothetical".
+
+![Discord, 18 Dec 2026: Mark's 50/50 offer, my reply, and his later messages calling it hypothetical](docs/discord-2026-12-18-levinai-offer.jpg)
+
+*Discord, 18 Dec 2026.*
